@@ -1,0 +1,5 @@
+{
+  "description": "This is a tool that takes text and removes all bad, unused characters.", 
+  "name": "textify_text",
+  "tool_class": "textify_text.TextifyTextTool"
+}
